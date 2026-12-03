@@ -25,7 +25,7 @@
       (+ 6 (- t pos))))
 
 (define (sorted s)
-  (list->string (sort (string->list s) < #:key (λ (x) (% (- 6 (hash-ref ring x)) 6)))))
+  (list->string (sort (string->list s) > #:key (λ (x) (f 0 (hash-ref ring x))))))
 
 (define (task2 s)
   (task1 (sorted s)))
